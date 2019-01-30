@@ -4,5 +4,5 @@ This code converts specified data of pixels into an image (email).
 
 For writing this assignment, I have used javascript and jquery.
 
-What you need to run this assignment :
+You need to run this assignment :
 * localhost - Apache services.
