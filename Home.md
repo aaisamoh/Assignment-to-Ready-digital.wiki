@@ -2,7 +2,7 @@
 
 This code converts specified data of pixels into an image (email).
 
-for writing this assignment, I use javascript and jquery.
+For writing this assignment, I use javascript and jquery.
 
 What you need to run this assignment :
 * localhost - Apache services.
